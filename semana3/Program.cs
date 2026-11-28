@@ -8,6 +8,13 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+builder.Services.AddStackExchangeRedisCache(options =>
+{
+    options.Configuration = "localhost:6379";
+    options.InstanceName = "LibrosApp:";
+});
+
 builder.Services.AddScoped<ILibroService, LibroService>();
 builder.Services.AddScoped<ILibroRepository, LibroRepository>();
 

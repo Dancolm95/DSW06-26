@@ -4,7 +4,7 @@ namespace semana3.Services;
 
 public interface ILibroService
 {
-    List<Libro> GetAll();
+    Task<List<Libro>> GetAll();
     Libro Save(Libro libro);
-    Libro GetById(int id);
+    Task<Libro> GetById(int id);
 }
