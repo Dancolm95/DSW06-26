@@ -41,6 +41,24 @@ public class LibroRepository : ILibroRepository
 
     public Libro GetById(int id)
     {
-        throw new NotImplementedException();
+        Libro libro = new Libro();
+        using (SqlConnection sqlConnection = new SqlConnection(_configuration["ConnectionStrings:BD"]))
+        {
+            sqlConnection.Open();
+            SqlCommand sqlCommand = new SqlCommand("SELECT * FROM libro where Id = @id", sqlConnection);
+            sqlCommand.Parameters.AddWithValue("@id", id);
+            SqlDataReader sqlDataReader = sqlCommand.ExecuteReader();
+            while (sqlDataReader.Read())
+            {
+                libro = new Libro()
+                {
+                    Id = sqlDataReader.GetInt32(0),
+                    Nombre = sqlDataReader.GetString(1),
+                    Autor = sqlDataReader.GetString(2),
+                    Editorial = sqlDataReader.GetString(3)
+                };
+            }
+        }
+        return libro;
     }
 }

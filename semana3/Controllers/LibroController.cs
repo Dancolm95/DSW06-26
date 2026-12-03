@@ -16,9 +16,10 @@ public class LibroController : ControllerBase
     }
 
     [HttpGet]
-    public IEnumerable<Libro> Get()
+    public async Task<IEnumerable<Libro>> Get()
     {
-        return _libroService.GetAll();
+        var libros = await _libroService.GetAll();
+        return libros;
     }
 
     [HttpPost]
@@ -28,8 +29,8 @@ public class LibroController : ControllerBase
     }
 
     [HttpGet("{id}")]
-    public Libro Get([FromRoute] int id)
+    public async Task<Libro> Get([FromRoute] int id)
     {
-        return _libroService.GetById(id);
+        return await _libroService.GetById(id);
     }
 }

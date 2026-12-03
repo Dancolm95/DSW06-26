@@ -68,3 +68,13 @@
 /Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
 /Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
 /Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Microsoft.Extensions.Caching.StackExchangeRedis.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Microsoft.Extensions.Options.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Microsoft.Extensions.Primitives.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/Pipelines.Sockets.Unofficial.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/StackExchange.Redis.dll
+/Users/mabmab/Desktop/VM11/DSW06-26/semana3/bin/Debug/net10.0/System.Diagnostics.DiagnosticSource.dll
